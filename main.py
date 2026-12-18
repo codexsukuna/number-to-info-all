@@ -1,5 +1,10 @@
 from fastapi import FastAPI, HTTPException, Query
-
+from huggingface_hub import hf_hub_download
+file_path = hf_hub_download(
+    repo_id="Huy3736dt/Number-to-info",
+    filename="Hi-Tek_Part_000.json",
+    repo_type="dataset"
+)
 app = FastAPI(
     title="Public Data API",
     description="Demo API for authorized, non-sensitive public records.",
